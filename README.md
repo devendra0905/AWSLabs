@@ -1,16 +1,12 @@
 # AWSLabs
 
-Hands-on AWS labs, infrastructure notes, and essential AWS CLI commands with English descriptions covering EC2, S3, IAM, VPC, Auto Scaling, CloudWatch, and EKS.
+## Release Notes
 
-## Repository Structure
+**Date** - **24 December 2026**
 
-- `.github/workflows/` — Central reusable workflows (`central-pages.yaml`, `lint.yaml`, `security-scan.yaml`) connected to CentralGitHubWorkflow
-- `README.md` — Repository overview and structure
-- `releasenotes.md` — Tracks updates, pipeline changes, and repository revisions over time. Release notes automatically published to `gh-pages`.
-
-## Live Release Notes
-
-Deployed automatically via `devendra0905/CentralGitHubWorkflow`: 👉 [https://devendra0905.github.io/AWSLabs/](https://devendra0905.github.io/AWSLabs/)
+- Initial standardized repository setup.
+- Pre-configured centralized GitHub Actions workflows (gh-pages, Lint, Security Scan).
+- Configured standard branch structure (`master`, `release`) and automated GitHub Pages deployment.
 
 ---
-For any query, please contact: singh.devops2107@gmail.com
+For any query, please contact: [singh.devops2107@gmail.com](mailto:singh.devops2107@gmail.com)
