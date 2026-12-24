@@ -4,7 +4,7 @@ Hands-on AWS labs, infrastructure notes, and essential AWS CLI commands with Eng
 
 ## Repository Structure
 
-- `.github/workflows/` — Central reusable workflows (`central-pages.yaml`, `lint.yaml`, `security-scan.yaml`) connected to CentralGitHubWorkflow
+- `.github/workflows/` — Central reusable workflows (`central-gh-pages.yaml`, `lint.yaml`, `security-scan.yaml`) connected to CentralGitHubWorkflow
 - `README.md` — Repository overview and structure
 - `releasenotes.md` — Tracks updates, pipeline changes, and repository revisions over time. Release notes automatically published to `gh-pages`.
 
@@ -13,4 +13,4 @@ Hands-on AWS labs, infrastructure notes, and essential AWS CLI commands with Eng
 Deployed automatically via `devendra0905/CentralGitHubWorkflow`: 👉 [https://devendra0905.github.io/AWSLabs/](https://devendra0905.github.io/AWSLabs/)
 
 ---
-For any query, please contact: singh.devops2107@gmail.com
+For any query, please contact: [singh.devops2107@gmail.com](mailto:singh.devops2107@gmail.com)
