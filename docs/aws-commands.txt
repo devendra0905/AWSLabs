@@ -168,6 +168,54 @@ aws eks update-kubeconfig --region ap-south-1 --name <CLUSTER_NAME>
 # List managed node groups for a cluster
 aws eks list-nodegroups --cluster-name <CLUSTER_NAME> --output table
 
+--------------------------------------------------------------------------------
+# AWS EKS Hands-On Lab Commands (ap-southeast-2)
+# Cluster: devendra-eks-lab | Kubernetes: v1.37
+--------------------------------------------------------------------------------
+
+7.1. Tool Checks & eksctl Installation
+aws --version
+kubectl version --client
+eksctl version
+
+# Install eksctl on Amazon Linux 2023
+curl --silent --location "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_$(uname -s)_amd64.tar.gz" | tar xz -C /tmp
+sudo mv /tmp/eksctl /usr/local/bin
+eksctl version
+
+7.2. AWS Region & Identity Verification
+aws configure set region ap-southeast-2
+aws configure get region
+aws sts get-caller-identity
+
+7.3. EKS Cluster Provisioning
+mkdir -p eks/manifests
+eksctl create cluster -f eks/cluster-config.yaml
+
+7.4. Cluster Context, Nodes & Add-ons Verification
+kubectl config current-context
+kubectl get nodes -o wide
+kubectl get pods -n kube-system
+
+7.5. Application Deployment & LoadBalancer Exposure
+kubectl apply -f eks/manifests/nginx-app.yaml
+kubectl get pods -l app=nginx-eks-demo
+kubectl get svc nginx-eks-demo-svc -w
+
+# Extract LoadBalancer URL
+LB_URL=$(kubectl get svc nginx-eks-demo-svc -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')
+echo "http://$LB_URL"
+curl -I "http://$LB_URL"
+
+7.6. Resource Metrics Check
+kubectl top nodes
+kubectl top pods
+
+7.7. Clean Teardown (Cost Optimization)
+# Always delete LoadBalancer services before deleting the EKS cluster
+kubectl delete -f eks/manifests/nginx-app.yaml
+eksctl delete cluster -f eks/cluster-config.yaml
+
 
 --------------------------------------------------------------------------------
 8. CLOUDWATCH & LOGS (MONITORING)
