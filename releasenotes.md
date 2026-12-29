@@ -12,7 +12,6 @@ AWS EKS Hands-On Lab (`devendra-eks-lab`)
 - Executed clean teardown by deleting the LoadBalancer service manifest first followed by `eksctl delete cluster` to avoid orphaned ELB resources and ongoing cloud costs.
 
 ---
-
 **Date** - **24 December 2026**
 
 - Added a consolidated `aws-commands.txt` file containing essential AWS CLI commands from basic to advanced.
