@@ -2,6 +2,15 @@
 
 ## Release Notes
 
+**Date** - **30 December 2026**
+
+EKS Best Practices, IRSA Example & Documentation Sync
+- Renamed `docs/aws-commands.txt` to `docs/AWSLabs-commands.txt` to standardize command file naming across repositories.
+- Added `eks/irsa-example.yaml` demonstrating IAM Roles for Service Accounts (IRSA) with resource requests/limits and pinned AWS CLI image tag.
+- Synced `README.md` repository structure with actual paths (`eks/cluster-config.yaml`, `eks/irsa-example.yaml`, `eks/manifests/`, and `docs/AWSLabs-commands.txt`).
+- Added a production best-practice note recommending pinned image tags (`nginx:1.27-alpine`) instead of `nginx:latest`.
+
+---
 **Date** - **27 December 2026**
 
 AWS EKS Hands-On Lab (`devendra-eks-lab`)
