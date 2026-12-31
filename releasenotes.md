@@ -2,6 +2,13 @@
 
 ## Release Notes
 
+**Date** - **31 December 2026**
+
+- Added sanitized `Master-EC2-Instance` disaster recovery snapshot (`backups/master-ec2-snapshot-2026-12-30/`) including system inventory and Launch Template user-data template.
+- Added `scripts/bootstrap-master.sh` to recreate the Master EC2 DevOps stack (`git`, `gh`, `awscli`, `docker`, `terraform`, `ansible`, `java 21`, `jenkins`, `containerd`, `kubeadm`/`kubelet`/`kubectl` v1.37) on Amazon Linux 2023.
+
+---
+
 **Date** - **30 December 2026**
 
 EKS Best Practices, IRSA Example & Documentation Sync
