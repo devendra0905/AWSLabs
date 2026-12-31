@@ -1,0 +1,4 @@
+*/2 * * * * KUBECONFIG=/etc/kubernetes/admin.conf /usr/local/bin/cleanup-k8s-nodes.sh >/dev/null 2>&1
+* * * * * KUBECONFIG=/etc/kubernetes/admin.conf /usr/local/bin/sync-ansible-hosts.sh >/dev/null 2>&1
+@reboot sleep 20 && /root/duckdns-update.sh
+*/5 * * * * /usr/local/bin/service-watchdog.sh --restart nginx httpd docker containerd kubelet mariadb crond sshd >> /var/log/service-watchdog-cron.log 2>&1

@@ -1,0 +1,7 @@
+total 154144
+drwxr-xr-x.  2 root     root           104 Dec 27 15:53 .
+drwxr-xr-x. 12 root     root           131 Oct 21 17:47 ..
+-rwxr-xr-x.  1 root     root           423 Dec 22 14:22 cleanup-k8s-nodes.sh
+-rwxr-xr-x.  1 ssm-user ssm-user 157827232 Dec  9 23:04 eksctl
+-rwxr-xr-x.  1 root     root          2608 Dec 26 17:43 service-watchdog.sh
+-rwxr-xr-x.  1 root     root           782 Dec 22 14:22 sync-ansible-hosts.sh

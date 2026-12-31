@@ -1,0 +1,7 @@
+CONTAINER ID   IMAGE                    COMMAND                  CREATED       STATUS                     PORTS                                       NAMES
+72d04e9d62e3   jenkinsdemo-app:latest   "catalina.sh run"        6 hours ago   Up 6 hours                 0.0.0.0:8086->8080/tcp, :::8086->8080/tcp   jenkinsdemo-staging
+a05dcb963bf4   1b0489175979             "catalina.sh run"        9 hours ago   Exited (143) 7 hours ago                                               jenkinsdemo-production
+bd89556a00cc   nginx:1.27               "/docker-entrypoint.…"   10 days ago   Up 6 hours                 0.0.0.0:8081->80/tcp, :::8081->80/tcp       my-nginx
+c7dd7e12fbc0   nginx                    "/docker-entrypoint.…"   5 weeks ago   Up 6 hours                 80/tcp                                      nginx1
+607412ae5b68   hello-world              "/hello"                 5 weeks ago   Exited (0) 5 weeks ago                                                 focused_meninsky
+16c5a53a6ce4   hello-world              "/hello"                 5 weeks ago   Exited (0) 5 weeks ago                                                 heuristic_hawking

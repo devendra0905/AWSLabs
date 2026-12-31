@@ -1,0 +1,21 @@
+NAMESPACE      NAME                                                READY   STATUS    RESTARTS         AGE    IP              NODE                                              NOMINATED NODE   READINESS GATES
+argocd         argocd-application-controller-0                     1/1     Running   0                4h1m   10.244.2.4      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-applicationset-controller-66bb86dc56-gxz65   1/1     Running   0                4h1m   10.244.2.10     ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-dex-server-6b9fc4dcb5-sthp7                  1/1     Running   0                4h1m   10.244.2.2      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-notifications-controller-b9879b4f4-f58nc     1/1     Running   0                4h1m   10.244.2.9      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-redis-858d85dc4f-pkf86                       1/1     Running   0                4h1m   10.244.2.3      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-repo-server-bbbd46774-nd58x                  1/1     Running   0                4h1m   10.244.2.6      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+argocd         argocd-server-5d696b767d-84gqj                      1/1     Running   0                4h1m   10.244.2.7      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+default        nginx-deployment-75cc477c85-2gjxr                   1/1     Running   0                4h1m   10.244.2.8      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+default        nginx-deployment-75cc477c85-fswvv                   1/1     Running   0                4h1m   10.244.2.11     ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+default        nginx-deployment-75cc477c85-xxnwj                   1/1     Running   0                4h1m   10.244.2.5      ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+kube-flannel   kube-flannel-ds-k8j4h                               1/1     Running   19 (5h54m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>
+kube-flannel   kube-flannel-ds-xwtwf                               1/1     Running   0                4h2m   172.31.44.25    ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+kube-system    coredns-559f6c778d-hn6v2                            1/1     Running   19 (5h52m ago)   18d    10.244.0.38     master-ec2-instance                               <none>           <none>
+kube-system    coredns-559f6c778d-nz556                            1/1     Running   19 (5h52m ago)   18d    10.244.0.39     master-ec2-instance                               <none>           <none>
+kube-system    etcd-master-ec2-instance                            1/1     Running   18 (5h52m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>
+kube-system    kube-apiserver-master-ec2-instance                  1/1     Running   18 (5h52m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>
+kube-system    kube-controller-manager-master-ec2-instance         1/1     Running   18 (5h54m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>
+kube-system    kube-proxy-6bscp                                    1/1     Running   0                4h2m   172.31.44.25    ip-172-31-44-25.ap-southeast-2.compute.internal   <none>           <none>
+kube-system    kube-proxy-kztfp                                    1/1     Running   18 (5h54m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>
+kube-system    kube-scheduler-master-ec2-instance                  1/1     Running   18 (5h52m ago)   18d    172.31.26.191   master-ec2-instance                               <none>           <none>

@@ -1,0 +1,9 @@
+REPOSITORY        TAG       IMAGE ID       CREATED         SIZE
+jenkinsdemo-app   58        58c6f1f61e1d   6 hours ago     557MB
+jenkinsdemo-app   latest    58c6f1f61e1d   6 hours ago     557MB
+jenkinsdemo-app   57        62709ae2676f   6 hours ago     557MB
+jenkinsdemo-app   56        241a371d85dd   7 hours ago     557MB
+<none>            <none>    1b0489175979   9 hours ago     557MB
+nginx             latest    14fb90841494   6 weeks ago     163MB
+hello-world       latest    e2ac70e7319a   9 months ago    10.1kB
+nginx             1.27      1e5f3c5b981a   20 months ago   192MB
